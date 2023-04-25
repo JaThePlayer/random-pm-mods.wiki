@@ -1,4 +1,6 @@
 # Info
+`enemy_items_api.merlon`
+
 This mod allows enemies to hold, and use items/badges.
 
 By default, the patch **does NOT** actually provide support for vanilla items to be used by enemies (aside from Life Shrooms), and it does not add AI to enemies to actually use any items. This might be added with additional mods in the future, or you can add this support yourself.
