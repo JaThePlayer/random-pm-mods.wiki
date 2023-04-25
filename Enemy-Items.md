@@ -5,6 +5,11 @@ This mod allows enemies to hold, and use items/badges.
 
 By default, the patch **does NOT** actually provide support for vanilla items to be used by enemies (aside from Life Shrooms), and it does not add AI to enemies to actually use any items. This might be added with additional mods in the future, or you can add this support yourself.
 
+## Config
+The config options are stored in `src/enemy_items/config.h`.
+
+Here, you can change how many items an enemy can have at once (default = 5).
+
 ## Adding enemy support
 To make an enemy have and use items, you'll need to edit their scripts.
 
